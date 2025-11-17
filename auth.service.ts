@@ -26,6 +26,7 @@ export class AuthService {
         if (user) {
           this.currentUser = user;
           localStorage.setItem('currentUser', JSON.stringify(user));
+          this.generateSessionToken();
           return true;
         }
         return false;
@@ -52,6 +53,7 @@ export class AuthService {
           map(addedUser => {
             this.currentUser = addedUser;
             localStorage.setItem('currentUser', JSON.stringify(addedUser));
+            this.generateSessionToken();
             return true;
           })
         );
@@ -63,6 +65,18 @@ export class AuthService {
   signOut(): void {
     this.currentUser = null;
     localStorage.removeItem('currentUser');
+    localStorage.removeItem('sessionToken');
+  }
+
+  // Generate session token
+  private generateSessionToken(): void {
+    const token = Math.random().toString(36).substring(2);
+    localStorage.setItem('sessionToken', token);
+  }
+
+  // Get session token
+  getSessionToken(): string | null {
+    return localStorage.getItem('sessionToken');
   }
 
   // Get current user
