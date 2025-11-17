@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { Observable, map, tap } from 'rxjs';
+import { Observable, map, switchMap, of } from 'rxjs';
 
 export interface User {
   id: number;
@@ -36,24 +36,25 @@ export class AuthService {
   // Sign up new user
   signUp(userData: { username: string; phone_no: string; email: string; password: string }): Observable<boolean> {
     return this.http.get<User[]>('http://localhost:3000/users').pipe(
-      map(users => {
+      switchMap(users => {
         const existingUser = users.find((u: User) => u.phone_no === userData.phone_no || u.email === userData.email);
         if (existingUser) {
-          return false; // User already exists
+          return of(false); // User already exists
         }
 
-        // Create new user
-        const newUser: User = {
-          id: users.length + 1,
+        // Create new user (json-server will assign ID)
+        const newUser: Omit<User, 'id'> = {
           ...userData
         };
 
-        // In a real app, you'd POST to backend. Here we just simulate.
-        // For demo purposes, we'll assume signup succeeds and set current user
-        this.currentUser = newUser;
-        localStorage.setItem('currentUser', JSON.stringify(newUser));
-
-        return true;
+        // POST to add new user
+        return this.http.post<User>('http://localhost:3000/users', newUser).pipe(
+          map(addedUser => {
+            this.currentUser = addedUser;
+            localStorage.setItem('currentUser', JSON.stringify(addedUser));
+            return true;
+          })
+        );
       })
     );
   }
