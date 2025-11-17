@@ -1,0 +1,92 @@
+.my-tickets-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.header-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+.vertical-line {
+  width: 4px;
+  height: 60px;
+  background-color: transparent;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.header-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.header-content h1 {
+  font-size: 2.5rem;
+  margin: 0;
+  color: #333;
+}
+
+.header-content p {
+  font-size: 1.1rem;
+  color: #666;
+  margin: 5px 0 0 0;
+}
+
+.tickets-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .my-tickets-container {
+    padding: 15px;
+    max-width: 100%;
+  }
+
+  .header-section {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+  }
+
+  .vertical-line {
+    width: 100%;
+    height: 4px;
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+
+  .header-content h1 {
+    font-size: 2rem;
+  }
+
+  .header-content p {
+    font-size: 1rem;
+  }
+
+  .tickets-list {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .my-tickets-container {
+    padding: 10px;
+  }
+
+  .header-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .header-content p {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,778 @@
+{
+  "movie-sections": [
+    {
+      "name": "Now Showing",
+      "movie_ids": [
+        "movie_001",
+        "movie_002",
+        "movie_005",
+        "movie_011",
+        "movie_012",
+        "movie_015",
+        "movie_017",
+        "movie_019"
+      ],
+      "id": "e28b"
+    },
+    {
+      "name": "Spotlight",
+      "movie_ids": [
+        "movie_003",
+        "movie_004",
+        "movie_006",
+        "movie_013",
+        "movie_014",
+        "movie_016",
+        "movie_018",
+        "movie_020"
+      ],
+      "id": "7f45"
+    },
+    {
+      "name": "Coming Soon",
+      "movie_ids": [
+        "movie_007",
+        "movie_008",
+        "movie_009",
+        "movie_010",
+        "movie_021",
+        "movie_022",
+        "movie_023",
+        "movie_024",
+        "movie_025"
+      ],
+      "id": "849e"
+    }
+  ],
+  "movies": [
+    {
+      "id": "movie_001",
+      "title": "Inception",
+      "image": "assets/images/movie_001.jpg",
+      "rating": "8.8/10",
+      "duration": "148 min",
+      "certificate": "PG-13",
+      "director": "Christopher Nolan",
+      "genre": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "category": "now_showing"
+    },
+    {
+      "id": "movie_002",
+      "title": "The Dark Knight",
+      "image": "assets/images/movie_002.jpg",
+      "rating": "9.0/10",
+      "duration": "152 min",
+      "certificate": "PG-13",
+      "director": "Christopher Nolan",
+      "genre": [
+        "Action",
+        "Crime"
+      ],
+      "category": "now_showing"
+    },
+    {
+      "id": "movie_003",
+      "title": "Interstellar",
+      "image": "assets/images/movie_003.jpg",
+      "rating": "8.6/10",
+      "duration": "169 min",
+      "certificate": "PG-13",
+      "director": "Christopher Nolan",
+      "genre": [
+        "Sci-Fi",
+        "Adventure"
+      ],
+      "category": "spotlight"
+    },
+    {
+      "id": "movie_004",
+      "title": "The Shawshank Redemption",
+      "image": "assets/images/movie_004.jpg",
+      "rating": "9.3/10",
+      "duration": "142 min",
+      "certificate": "R",
+      "director": "Frank Darabont",
+      "genre": [
+        "Drama"
+      ],
+      "category": "spotlight"
+    },
+    {
+      "id": "movie_005",
+      "title": "Pulp Fiction",
+      "image": "assets/images/movie_005.jpg",
+      "rating": "8.9/10",
+      "duration": "154 min",
+      "certificate": "R",
+      "director": "Quentin Tarantino",
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "category": "now_showing"
+    },
+    {
+      "id": "movie_006",
+      "title": "The Godfather",
+      "image": "assets/images/movie_006.jpg",
+      "rating": "9.2/10",
+      "duration": "175 min",
+      "certificate": "R",
+      "director": "Francis Ford Coppola",
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "category": "spotlight"
+    },
+    {
+      "id": "movie_007",
+      "title": "Avatar: The Way of Water",
+      "image": "assets/images/movie_007.jpg",
+      "rating": "7.6/10",
+      "duration": "192 min",
+      "certificate": "PG-13",
+      "director": "James Cameron",
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
+      "category": "coming_soon"
+    },
+    {
+      "id": "movie_008",
+      "title": "Oppenheimer",
+      "image": "assets/images/movie_008.jpg",
+      "rating": "8.3/10",
+      "duration": "180 min",
+      "certificate": "R",
+      "director": "Christopher Nolan",
+      "genre": [
+        "Biography",
+        "Drama"
+      ],
+      "category": "coming_soon"
+    },
+    {
+      "id": "movie_009",
+      "title": "Barbie",
+      "image": "assets/images/movie_009.jpg",
+      "rating": "6.9/10",
+      "duration": "114 min",
+      "certificate": "PG-13",
+      "director": "Greta Gerwig",
+      "genre": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "category": "coming_soon"
+    },
+    {
+      "id": "movie_010",
+      "title": "Dune: Part Two",
+      "image": "assets/images/movie_010.jpg",
+      "rating": "8.5/10",
+      "duration": "166 min",
+      "certificate": "PG-13",
+      "director": "Denis Villeneuve",
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
+      "category": "coming_soon"
+    },
+    {
+      "id": "movie_011",
+      "title": "The Matrix",
+      "image": "assets/images/movie_011.jpg",
+      "rating": "8.7/10",
+      "duration": "136 min",
+      "certificate": "R",
+      "director": "Lana Wachowski",
+      "genre": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "category": "now_showing"
+    },
+    {
+      "id": "movie_012",
+      "title": "Fight Club",
+      "image": "assets/images/movie_012.jpg",
+      "rating": "8.8/10",
+      "duration": "139 min",
+      "certificate": "R",
+      "director": "David Fincher",
+      "genre": [
+        "Drama"
+      ],
+      "category": "now_showing"
+    },
+    {
+      "id": "movie_013",
+      "title": "Forrest Gump",
+      "image": "assets/images/movie_013.jpg",
+      "rating": "8.8/10",
+      "duration": "142 min",
+      "certificate": "PG-13",
+      "director": "Robert Zemeckis",
+      "genre": [
+        "Drama",
+        "Romance"
+      ],
+      "category": "spotlight"
+    },
+    {
+      "id": "movie_014",
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "image": "assets/images/movie_014.jpg",
+      "rating": "8.8/10",
+      "duration": "178 min",
+      "certificate": "PG-13",
+      "director": "Peter Jackson",
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
+      "category": "spotlight"
+    },
+    {
+      "id": "movie_015",
+      "title": "Gladiator",
+      "image": "assets/images/movie_015.jpg",
+      "rating": "8.5/10",
+      "duration": "155 min",
+      "certificate": "R",
+      "director": "Ridley Scott",
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
+      "category": "now_showing"
+    },
+    {
+      "id": "movie_016",
+      "title": "The Silence of the Lambs",
+      "image": "assets/images/movie_016.jpg",
+      "rating": "8.6/10",
+      "duration": "118 min",
+      "certificate": "R",
+      "director": "Jonathan Demme",
+      "genre": [
+        "Crime",
+        "Drama"
+      ],
+      "category": "spotlight"
+    },
+    {
+      "id": "movie_017",
+      "title": "Jurassic Park",
+      "image": "assets/images/movie_017.jpg",
+      "rating": "8.1/10",
+      "duration": "127 min",
+      "certificate": "PG-13",
+      "director": "Steven Spielberg",
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
+      "category": "now_showing"
+    },
+    {
+      "id": "movie_018",
+      "title": "Schindler's List",
+      "image": "assets/images/movie_018.jpg",
+      "rating": "8.9/10",
+      "duration": "195 min",
+      "certificate": "R",
+      "director": "Steven Spielberg",
+      "genre": [
+        "Biography",
+        "Drama"
+      ],
+      "category": "spotlight"
+    },
+    {
+      "id": "movie_019",
+      "title": "The Avengers",
+      "image": "assets/images/movie_019.jpg",
+      "rating": "8.0/10",
+      "duration": "143 min",
+      "certificate": "PG-13",
+      "director": "Joss Whedon",
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
+      "category": "now_showing"
+    },
+    {
+      "id": "movie_020",
+      "title": "Titanic",
+      "image": "assets/images/movie_020.jpg",
+      "rating": "7.8/10",
+      "duration": "195 min",
+      "certificate": "PG-13",
+      "director": "James Cameron",
+      "genre": [
+        "Drama",
+        "Romance"
+      ],
+      "category": "spotlight"
+    },
+    {
+      "id": "movie_021",
+      "title": "Mad Max: Fury Road",
+      "image": "assets/images/movie_021.jpg",
+      "rating": "8.1/10",
+      "duration": "120 min",
+      "certificate": "R",
+      "director": "George Miller",
+      "genre": [
+        "Action",
+        "Adventure"
+      ],
+      "category": "coming_soon"
+    },
+    {
+      "id": "movie_022",
+      "title": "The Wolf of Wall Street",
+      "image": "assets/images/movie_022.jpg",
+      "rating": "8.2/10",
+      "duration": "180 min",
+      "certificate": "R",
+      "director": "Martin Scorsese",
+      "genre": [
+        "Biography",
+        "Crime"
+      ],
+      "category": "coming_soon"
+    },
+    {
+      "id": "movie_023",
+      "title": "Inglourious Basterds",
+      "image": "assets/images/movie_023.jpg",
+      "rating": "8.3/10",
+      "duration": "153 min",
+      "certificate": "R",
+      "director": "Quentin Tarantino",
+      "genre": [
+        "Adventure",
+        "Drama"
+      ],
+      "category": "coming_soon"
+    },
+    {
+      "id": "movie_024",
+      "title": "The Social Network",
+      "image": "assets/images/movie_024.jpg",
+      "rating": "7.7/10",
+      "duration": "120 min",
+      "certificate": "PG-13",
+      "director": "David Fincher",
+      "genre": [
+        "Biography",
+        "Drama"
+      ],
+      "category": "coming_soon"
+    },
+    {
+      "id": "movie_025",
+      "title": "Black Swan",
+      "image": "assets/images/movie_025.jpg",
+      "rating": "8.0/10",
+      "duration": "108 min",
+      "certificate": "R",
+      "director": "Darren Aronofsky",
+      "genre": [
+        "Drama",
+        "Thriller"
+      ],
+      "category": "coming_soon"
+    }
+  ],
+  "seating-arrangement": {
+    "layout": [
+      [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        null,
+        "A11",
+        "A12",
+        "A13",
+        "A14",
+        "A15",
+        "A16",
+        "A17",
+        "A18",
+        "A19",
+        "A20"
+      ],
+      [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9",
+        "B10",
+        null,
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16",
+        "B17",
+        "B18",
+        "B19",
+        "B20"
+      ],
+      [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        null,
+        "C11",
+        "C12",
+        "C13",
+        "C14",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C19",
+        "C20"
+      ],
+      [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        null,
+        "D11",
+        "D12",
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18",
+        "D19",
+        "D20"
+      ],
+      [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        null,
+        "E11",
+        "E12",
+        "E13",
+        "E14",
+        "E15",
+        "E16",
+        "E17",
+        "E18",
+        "E19",
+        "E20"
+      ],
+      [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        null,
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20"
+      ],
+      [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6",
+        "G7",
+        "G8",
+        "G9",
+        "G10",
+        null,
+        "G11",
+        "G12",
+        "G13",
+        "G14",
+        "G15",
+        "G16",
+        "G17",
+        "G18",
+        "G19",
+        "G20"
+      ],
+      [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8",
+        "H9",
+        "H10",
+        null,
+        "H11",
+        "H12",
+        "H13",
+        "H14",
+        "H15",
+        "H16",
+        "H17",
+        "H18",
+        "H19",
+        "H20"
+      ]
+    ],
+    "pricing": {
+      "A": 500,
+      "B": 350,
+      "C": 350,
+      "D": 350,
+      "E": 350,
+      "F": 200,
+      "G": 200,
+      "H": 200
+    },
+    "booked": [
+      "A1",
+      "A5",
+      "A15",
+      "C8",
+      "D12",
+      "H19"
+    ]
+  },
+  "theatres": [
+    {
+      "id": "1",
+      "name": "PVR Cinemas",
+      "location": "Mumbai",
+      "logo": "pvr-logo",
+      "showtimes": [
+        {
+          "id": 1,
+          "type": "Regular 2D",
+          "price_min": 400,
+          "price_max": 600,
+          "times": [
+            "10:00 AM",
+            "1:00 PM",
+            "4:00 PM",
+            "7:00 PM",
+            "10:00 PM"
+          ]
+        },
+        {
+          "id": 2,
+          "type": "Gold 2D",
+          "price_min": 600,
+          "price_max": 1000,
+          "times": [
+            "11:00 AM",
+            "2:00 PM",
+            "5:00 PM",
+            "8:00 PM"
+          ]
+        },
+        {
+          "id": 3,
+          "type": "Velvet 2D",
+          "price_min": 800,
+          "price_max": 1200,
+          "times": [
+            "12:00 PM",
+            "3:00 PM",
+            "6:00 PM",
+            "9:00 PM"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "INOX",
+      "location": "Delhi",
+      "logo": "inox-logo",
+      "showtimes": [
+        {
+          "id": 4,
+          "type": "Regular 2D",
+          "price_min": 350,
+          "price_max": 550,
+          "times": [
+            "9:30 AM",
+            "12:30 PM",
+            "3:30 PM",
+            "6:30 PM",
+            "9:30 PM"
+          ]
+        },
+        {
+          "id": 5,
+          "type": "Premium 2D",
+          "price_min": 550,
+          "price_max": 850,
+          "times": [
+            "10:30 AM",
+            "1:30 PM",
+            "4:30 PM",
+            "7:30 PM"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Cinepolis",
+      "location": "Bangalore",
+      "logo": "cinepolis-logo",
+      "showtimes": [
+        {
+          "id": 6,
+          "type": "Regular 2D",
+          "price_min": 380,
+          "price_max": 580,
+          "times": [
+            "10:15 AM",
+            "1:15 PM",
+            "4:15 PM",
+            "7:15 PM",
+            "10:15 PM"
+          ]
+        },
+        {
+          "id": 7,
+          "type": "Executive 2D",
+          "price_min": 580,
+          "price_max": 880,
+          "times": [
+            "11:15 AM",
+            "2:15 PM",
+            "5:15 PM",
+            "8:15 PM"
+          ]
+        },
+        {
+          "id": 8,
+          "type": "Luxury 2D",
+          "price_min": 750,
+          "price_max": 1050,
+          "times": [
+            "12:15 PM",
+            "3:15 PM",
+            "6:15 PM",
+            "9:15 PM"
+          ]
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "phone_no": "1234567890",
+      "email": "admin@example.com",
+      "password": "pass123"
+    },
+    {
+      "id": "16aa",
+      "username": "dark",
+      "phone_no": "0987654321",
+      "email": "dark@da.rk",
+      "password": "pass123"
+    }
+  ],
+  "tickets": [
+    {
+      "id": "cd7b",
+      "userId": "1",
+      "movieId": "movie_001",
+      "theatreId": "3",
+      "showtimeId": 6,
+      "selectedDay": "2025-11-17T17:17:34.544Z",
+      "selectedTime": "10:15 PM",
+      "selectedSeats": [
+        "D7"
+      ],
+      "totalPrice": 335,
+      "bookingDate": "2025-11-17T17:17:47.000Z",
+      "status": "active"
+    },
+    {
+      "id": "cc24",
+      "userId": "1",
+      "movieId": "movie_005",
+      "theatreId": "2",
+      "showtimeId": 4,
+      "selectedDay": "2025-11-17T17:27:19.722Z",
+      "selectedTime": "9:30 PM",
+      "selectedSeats": [
+        "H9",
+        "G6",
+        "F8"
+      ],
+      "totalPrice": 610,
+      "bookingDate": "2025-11-17T17:27:43.411Z",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<header class="header">
+  <div class="logo" (click)="goToHome()">
+    <h1>MoviePortal</h1>
+  </div>
+  <div class="right-section">
+    <div class="search-bar">
+      <input
+        type="text"
+        [(ngModel)]="searchQuery"
+        placeholder="Search movies..."
+        (input)="onSearchInput($event)"
+        (keyup.enter)="onSearch()"
+      />
+      <span>🔍</span>
+    </div>
+    <nav class="nav-links">
+      <a routerLink="/home/my-tickets" routerLinkActive="active">My Tickets</a>
+    </nav>
+    <div class="user-info">
+      <div class="user-avatar">{{ getUserInitial() }}</div>
+    </div>
+  </div>
+
+  <!-- Search Results Overlay -->
+  <div class="search-results-overlay" *ngIf="showSearchResults">
+    <div class="search-results-container">
+      <h3>Search Results for "{{ searchQuery }}" ({{ searchResults.length }} found)</h3>
+      <div class="search-results-grid">
+        <app-movie-card *ngFor="let movie of searchResults" [movie]="movie" (click)="selectMovie(movie)"></app-movie-card>
+      </div>
+    </div>
+  </div>
+</header>

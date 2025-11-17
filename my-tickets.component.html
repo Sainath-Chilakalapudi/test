@@ -1,0 +1,16 @@
+<div class="my-tickets-container">
+  <div class="header-section">
+    <div class="vertical-line"></div>
+    <div class="header-content">
+      <h1>My Tickets</h1>
+      <p>List of tickets and transactions you made</p>
+    </div>
+  </div>
+
+  <div class="tickets-list">
+    <app-ticket-card
+      *ngFor="let ticket of ticketsWithDetails$ | async"
+      [ticket]="ticket">
+    </app-ticket-card>
+  </div>
+</div>

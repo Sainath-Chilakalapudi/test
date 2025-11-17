@@ -1,0 +1,14 @@
+<div class="home-container">
+  <app-header></app-header>
+
+  <main class="main-content">
+    <div *ngIf="!router.url.includes('/schedule') && !router.url.includes('/seat-selection') && !router.url.includes('/payment') && !router.url.includes('/payment-confirmation') && !router.url.includes('/my-tickets')">
+      <app-movie-section
+        *ngFor="let section of movieSections; trackBy: trackBySectionName"
+        [section]="section"
+        [movies]="getMoviesForSection(section)">
+      </app-movie-section>
+    </div>
+    <router-outlet></router-outlet>
+  </main>
+</div>
